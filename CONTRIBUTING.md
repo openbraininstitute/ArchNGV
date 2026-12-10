@@ -105,4 +105,4 @@ the main (upstream) repository:
     git pull --ff upstream main
     ```
 
-[github]: https://github.com/BlueBrain/ArchNGV
+[github]: https://github.com/openbraininstitute/ArchNGV

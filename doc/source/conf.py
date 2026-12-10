@@ -58,7 +58,7 @@ exclude_patterns = []
 # The theme to use for HTML and HTML Help pages.  See the documentation for
 # a list of builtin themes.
 #
-html_theme = "sphinx-bluebrain-theme"
+html_theme = "obi_sphinx_theme"
 
 # Add any paths that contain custom static files (such as style sheets) here,
 # relative to this directory. They are copied after the builtin static files,
@@ -66,9 +66,14 @@ html_theme = "sphinx-bluebrain-theme"
 # html_static_path = ['_static']
 
 html_theme_options = {
-    "repo_url": "https://github.com/openbraininstitute/ArchNGV",
-    "repo_name": "openbraininstitute/ArchNGV",
-    "metadata_distribution": "archngv",
+    "icon_links": [
+        {
+            "name": "GitHub",
+            "url": "https://github.com/openbraininstitute/ArchNGV",
+            "icon": "fa-brands fa-github",
+        },
+    ],
+    "navbar_align": "left",
 }
 
 html_title = "ngv building framework"
